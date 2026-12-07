@@ -99,7 +99,7 @@ stellar contract invoke --id "$CONFIG_ID" --source "$SOURCE" \
 Immediately post in the incident channel (Slack / Discord):
 
 ```
-[P0 INCIDENT] sorobanpool-contracts paused (scope=<scope>)
+[P0 INCIDENT] stellar-setts-sorobanpool-contracts paused (scope=<scope>)
 Reason: <one-line description>
 Affected: <what users cannot do>
 Still available: refunds, expiry, failure paths, dispute timeouts, settlement

@@ -1,4 +1,4 @@
-//! Test harness wiring all SorobanPool contracts together with a real USDC token.
+//! Test harness wiring all stellar-setts-sorobanpool-contracts together with a real USDC token.
 use config::{Config, ConfigClient};
 use disputes::{Disputes, DisputesClient};
 use group_buy::{GroupBuy, GroupBuyClient};

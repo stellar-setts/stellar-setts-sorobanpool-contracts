@@ -2,9 +2,9 @@
 
 > **Audience:** Claude Code (the build agent) and human contributors.
 > **Purpose:** Everything needed to build SorobanPool from an empty GitHub org to a mainnet-ready product.
-> **Org layout:** three repositories — `sorobanpool-contracts`, `sorobanpool-backend`, `sorobanpool-frontend`.
+> **Org layout:** three repositories — `stellar-setts-sorobanpool-contracts`, `sorobanpool-backend`, `sorobanpool-frontend`.
 > **Status of this document:** source of truth. If code and brief disagree, raise it in an issue and update the brief in the same PR that changes behaviour.
-> This copy lives in `sorobanpool-contracts/docs/brief.md`; the backend and frontend READMEs link to it.
+> This copy lives in `stellar-setts-sorobanpool-contracts/docs/brief.md`; the backend and frontend READMEs link to it.
 
 ---
 
@@ -217,7 +217,7 @@ All counters and tiers are on-chain in the `reputation` contract; thresholds are
                              External: KYC/KYB, SMS/WhatsApp, NGN anchor, FX
 ```
 
-### 4.1 Contracts (in `sorobanpool-contracts`)
+### 4.1 Contracts (in `stellar-setts-sorobanpool-contracts`)
 
 | Contract | Responsibility |
 |---|---|
@@ -300,7 +300,7 @@ Each flow lists UI → backend → chain steps. Each must have an E2E test (Sect
 
 ---
 
-## 6. Repo: `sorobanpool-contracts`
+## 6. Repo: `stellar-setts-sorobanpool-contracts`
 
 ### 6.1 Stack
 - Rust stable pinned via `rust-toolchain.toml`; WASM target as specified by current Soroban docs (verify, e.g. `wasm32v1-none`).
@@ -310,7 +310,7 @@ Each flow lists UI → backend → chain steps. Each must have an E2E test (Sect
 
 ### 6.2 Layout
 ```
-sorobanpool-contracts/
+stellar-setts-sorobanpool-contracts/
 ├── Cargo.toml
 ├── rust-toolchain.toml
 ├── contracts/

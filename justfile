@@ -1,4 +1,4 @@
-# Common developer recipes for SorobanPool contracts
+# Common developer recipes for stellar-setts-sorobanpool-contracts
 
 default:
     @just --list
